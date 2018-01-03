@@ -12,3 +12,4 @@
 
 path路径下的文件是否存在： `os.path.isfile(path)`  如果是在当前目录下，就可以直接输入文件名
 
+path是要移除的文件路径： `os.remove(path)`
