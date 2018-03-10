@@ -51,7 +51,7 @@
         // Surface改变的的时候调用
         @Override
         public void onSurfaceChanged(GL10 gl, int width, int height) {
-            // 设置窗口大小
+            // 设置窗口大小，是窗口大小窗口大小窗口大小
             gl.glViewport(width / 4, width / 2, width / 2, height / 2);
         }
 
