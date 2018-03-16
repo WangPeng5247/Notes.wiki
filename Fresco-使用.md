@@ -1,3 +1,6 @@
+参考：https://www.fresco-cn.org/docs/using-drawees-xml.html
+
+
 **1.编辑 build.gradle 文件:**
 
 `dependencies {`
